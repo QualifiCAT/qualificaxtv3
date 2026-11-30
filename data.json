@@ -6841,6 +6841,72 @@
     "serie": true
   },
   {
+    "titol": "Futbol",
+    "codi": "futbol",
+    "edat": "0",
+    "serie": true
+  },
+  {
+    "titol": "+Esports",
+    "codi": "mes-esports",
+    "edat": "0",
+    "serie": true
+  },
+  {
+    "titol": "Copa Amèrica",
+    "codi": "copa-america",
+    "edat": "0",
+    "serie": true
+  },
+  {
+    "titol": "Handbol",
+    "codi": "handbol",
+    "edat": "0",
+    "serie": true
+  },
+  {
+    "titol": "Ciclisme",
+    "codi": "ciclisme",
+    "edat": "0",
+    "serie": true
+  },
+  {
+    "titol": "Barcelona Open Banc Sabadell",
+    "codi": "barcelona-open-banc-sabadell",
+    "edat": "0",
+    "serie": true
+  },
+  {
+    "titol": "Volta ciclista a Catalunya",
+    "codi": "volta-a-catalunya",
+    "edat": "0",
+    "serie": true
+  },
+  {
+    "titol": "Kings World Cup Clubs",
+    "codi": "kings-week",
+    "edat": "0",
+    "serie": true
+  },
+  {
+    "titol": "Bàsquet",
+    "codi": "basquet",
+    "edat": "0",
+    "serie": true
+  },
+  {
+    "titol": "Futbol sala",
+    "codi": "futbol-sala",
+    "edat": "0",
+    "serie": true
+  },
+  {
+    "titol": "Hoquei patins",
+    "codi": "hoquei-patins",
+    "edat": "0",
+    "serie": true
+  },
+  {
     "titol": "Campanades de Cap d'Any",
     "codi": "campanades-de-cap-dany",
     "edat": "10",
