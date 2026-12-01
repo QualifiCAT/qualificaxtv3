@@ -1440,9 +1440,9 @@
   },
   {
     "titol": "A Seattle amb amor",
-    "codi": "6065844",
-    "edat": "10",
-    "potser": "drogues lícites o il·lícites i llenguatge groller"
+    "codi": "6070834",
+    "edat": "7",
+    "potser": "situacions angoixants, llenguatge groller i conductes incíviques"
   },
   {
     "titol": "Una cita amb el destí",
@@ -6911,6 +6911,48 @@
     "codi": "campanades-de-cap-dany",
     "edat": "10",
     "serie": true
+  },
+  {
+    "titol": "Els seductors",
+    "codi": "5548605",
+    "edat": "13",
+    "possible": "continguts sexuals"
+  },
+  {
+    "titol": "Tresor",
+    "codi": "4030110",
+    "edat": "10",
+    "possible": "drogues lícites o il·lícites i llenguatge groller"
+  },
+  {
+    "titol": "Una mica gelosa",
+    "codi": "6157678",
+    "edat": "13",
+    "possible": "drogues lícites o il·lícites"
+  },
+  {
+    "titol": "Wonder Wheel",
+    "codi": "6367888",
+    "edat": "10",
+    "possible": "violència, continguts sexuals, situacions angoixants, drogues lícites o il·lícites i llenguatge groller"
+  },
+  {
+    "titol": "Deixa't anar!",
+    "codi": "6398861",
+    "edat": "13",
+    "possible": "drogues lícites o il·lícites i llenguatge groller"
+  },
+  {
+    "titol": "Nova vida a Nova York",
+    "codi": "6405528",
+    "edat": "13",
+    "possible": "continguts sexuals i llenguatge groller"
+  },
+  {
+    "titol": "Cartes a Roxane",
+    "codi": "6400278",
+    "edat": "10",
+    "possible": "continguts sexuals i drogues lícites o il·lícites"
   },
   {
     "_comment": "----------------------------------------------------------------------------------------------------------------------------------",
@@ -20326,9 +20368,9 @@
   {
     "titol": "Majoria absoluta",
     "codi": "majoria-absoluta",
-    "edat": "7",
+    "edat": "13",
     "orig": "TP",
-    "potser": "llenguatge groller (CAC)",
+    "potser": "continguts sexuals, drogues lícites o il·lícites i llenguatge groller",
     "cac": "7",
     "serie": true,
     "tv3": true
