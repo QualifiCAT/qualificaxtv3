@@ -6775,12 +6775,6 @@
     "potser": "violència i situacions angoixants"
   },
   {
-    "titol": "La Marató de 3Cat Com s'ha fet el disc 2026",
-    "codi": "6438690",
-    "edat": "10",
-    "potser": "drogues lícites o il·lícites i llenguatge groller"
-  },
-  {
     "titol": "Festival Zoom Igualada 2026",
     "codi": "6438155",
     "edat": "13",
@@ -11473,6 +11467,13 @@
     "codi": "6435050",
     "edat": "7",
     "raons": "Llenguatge groller ocasional d'intensitat baixa"
+  },
+  {
+    "titol": "El Disc de La Marató - La Marató que parla neuro: Com s'ha fet el disc",
+    "codi": "6438690",
+    "edat": "7",
+    "raons": "Continguts sexuals ocasionals d'explicitació baixa<br>Llenguatge groller ocasional d'intensitat baixa",
+    "mesinfo": "<b>Sexe</b><br>Es fa servir el terme 'somni humit' en un context metafòric al·ludint a una cançó que va acabar sent una meravella.<br><br><b>Llenguatge groller</b><br>Es diu 'fins als pebrots', 'fot' i 'hòstia' de manera ocasional en contextos distesos.<br><br>Hi ha situacions ocasionals de por i angoixa lleu en incloure mencions a malalties neurodegeneratives i les seves afectacions en la memòria, amb metàfores i de manera passatgera. Algunes cançons fan al·lusions a begudes alcohòliques, sense mencions al seu consum."
   },
   {
     "titol": "El discurs del rei (2010)",
