@@ -6619,13 +6619,6 @@
     "serie": true
   },
   {
-    "titol": "Cançonarres",
-    "codi": "canconarres",
-    "edat": "10",
-    "potser": "violència i drogues lícites o il·lícites",
-    "serie": true
-  },
-  {
     "titol": "La finestra indiscreta",
     "codi": "la-finestra-indiscreta",
     "edat": "10",
@@ -6971,6 +6964,13 @@
     "codi": "6137965",
     "edat": "7",
     "potser": "discriminació i llenguatge groller"
+  },
+  {
+    "titol": "Magnesi per compassió",
+    "codi": "magnesi-per-compassio",
+    "edat": "13",
+    "potser": "continguts sexuals",
+    "serie": true
   },
   {
     "_comment": "----------------------------------------------------------------------------------------------------------------------------------",
@@ -9482,6 +9482,65 @@
     "codi": "6266287",
     "edat": "10",
     "raons": "Violència ocasional, versemblant, no explícita, d'intensitat lleu, no legitimada"
+  },
+  {
+    "titol": "Cançonarres",
+    "codi": "canconarres",
+    "edat": "10",
+    "orig": "TP",
+    "serie": true,
+    "sx3": true
+  },
+  {
+    "titol": "Cançonarres 1x07 - &quot;El gat rumberu&quot;",
+    "codi": "6400215",
+    "edat": "0",
+    "mesinfo": "Hi ha presència de continguts de caràcter molt lleu, com quan es fan al·lusions metafòriques a la mort d'un gat que va gastar 'sis vides', es parla d'un 'gat disparat' sense al·lusions a cap tipus de violència, o quan una persona s'equivoca i llegeix 'mamin' en comptes de 'manin' i provoca rialles. (S'inclouen imatges generades per intel·ligència artificial.)"
+  },
+  {
+    "titol": "Cançonarres 1x09 - &quot;Louisiana o els camps de cotó&quot;",
+    "codi": "6400228",
+    "edat": "10",
+    "raons": "Consum de drogues lícites (tabac), presentat de manera neutra",
+    "mesinfo": "<b>Drogues</b><br>La cançó fa una al·lusió normalitzadora del consum de tabac presentant-lo com una costum del protagonista en moments reflexius.<br><br>Hi ha llenguatge groller ocasional d'intensitat baixa ('fot'). (S'inclouen imatges generades per intel·ligència artificial.)"
+  },
+  {
+    "titol": "Cançonarres 1x10 - &quot;Ser un pirata&quot;",
+    "codi": "6400227",
+    "edat": "10",
+    "raons": "Violència reiterada, irreal, no explícita, d'intensitat greu, no legitimada",
+    "mesinfo": "<b>Violència</b><br>Es fan referències reiterades, còmiques i irreals a mutilacions, com ara perdre un ull o un testicle.<br><br>Hi ha llenguatge groller ocasional d'intensitat baixa ('ou' en referència a un testicle). (S'inclouen imatges generades per intel·ligència artificial.)"
+  },
+  {
+    "titol": "Cançonarres 2x01 - &quot;Només Nadal&quot;",
+    "codi": "6434573",
+    "edat": "0",
+    "mesinfo": "(S'inclouen imatges generades per intel·ligència artificial.)"
+  },
+  {
+    "titol": "Cançonarres 2x02 - &quot;Quan somrius&quot;",
+    "codi": "6434574",
+    "edat": "0",
+    "mesinfo": "(S'inclouen imatges generades per intel·ligència artificial.)"
+  },
+  {
+    "titol": "Cançonarres 2x03 - &quot;El noi de la mare&quot;",
+    "codi": "6434570",
+    "edat": "0",
+    "mesinfo": "(S'inclouen imatges generades per intel·ligència artificial.)"
+  },
+  {
+    "titol": "Cançonarres 2x04 - &quot;El Rabadà&quot;",
+    "codi": "6434569",
+    "edat": "7",
+    "raons": "Llenguatge groller ocasional d'intensitat baixa",
+    "mesinfo": "<b>Llenguatge groller</b><br>Un dels artistes diu 'ai, merda' una vegada. Tot i que no es comptabilitza com a llenguatge groller, també es diu 'cagar' en el context del Tió de Nadal.<br><br>(S'inclouen imatges generades per intel·ligència artificial.)"
+  },
+  {
+    "titol": "Cançonarres 2x05 - &quot;Aquí és Nadal i estic content&quot;",
+    "codi": "6434577",
+    "edat": "0",
+    "mesinfo": "(S'inclouen imatges generades per intel·ligència artificial.)"
   },
   {
     "titol": "Casa búho",
