@@ -6991,6 +6991,30 @@
     "serie": true
   },
   {
+    "titol": "eldocu Alexina B. Vides en composició",
+    "codi": "6366718",
+    "edat": "10",
+    "potser": "situacions angoixants i drogues lícites o il·lícites"
+  },
+  {
+    "titol": "eldocu Alexina B. Vides en composició",
+    "codi": "6366718",
+    "edat": "10",
+    "potser": "situacions angoixants i drogues lícites o il·lícites"
+  },
+  {
+    "titol": "eldocu Cuchillo de palo",
+    "codi": "4576312",
+    "edat": "13",
+    "potser": "violència"
+  },
+  {
+    "titol": "L'amor és a l'aire",
+    "codi": "6194002",
+    "edat": "13",
+    "potser": "continguts sexuals, drogues lícites o il·lícites, discriminació i llenguatge groller"
+  },
+  {
     "_comment": "----------------------------------------------------------------------------------------------------------------------------------",
     "titol": "13 anys... i un dia",
     "codi": "tretze-anys-i-un-dia",
@@ -8159,6 +8183,12 @@
     "codi": "6438830",
     "edat": "13",
     "raons": "Continguts sexuals freqüents d'explicitació mitjana<br>Llenguatge groller reiterat d'intensitat alta"
+  },
+  {
+    "titol": "APM? 03/12/2026",
+    "codi": "6440351",
+    "edat": "13",
+    "raons": "Al·lusions al consum de drogues il·lícites (marihuana), presentat de manera neutra"
   },
   {
     "titol": "Arrietty i el món dels remenuts (2010)",
@@ -23074,6 +23104,12 @@
   {
     "titol": "Polònia 27/11/2026",
     "codi": "6438864",
+    "edat": "13",
+    "raons": "Llenguatge groller freqüent d'intensitat alta"
+  },
+  {
+    "titol": "Polònia 03/12/2026",
+    "codi": "6440401",
     "edat": "13",
     "raons": "Llenguatge groller freqüent d'intensitat alta"
   },
