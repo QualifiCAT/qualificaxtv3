@@ -382,6 +382,12 @@
     "serie": true
   },
   {
+    "titol": "Quan arribin els marcians",
+    "codi": "marcians",
+    "edat": "13",
+    "serie": true
+  },
+  {
     "titol": "American History X",
     "codi": "6420484",
     "edat": "18",
