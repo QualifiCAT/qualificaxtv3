@@ -6986,9 +6986,15 @@
   {
     "titol": "Magnesi per compassió",
     "codi": "magnesi-per-compassio",
-    "edat": "13",
+    "edat": "0",
     "potser": "continguts sexuals",
     "serie": true
+  },
+  {
+    "titol": "L'espia anglès",
+    "codi": "6437563",
+    "edat": "0",
+    "potser": "continguts sexuals"
   },
   {
     "_comment": "----------------------------------------------------------------------------------------------------------------------------------",
