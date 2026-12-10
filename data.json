@@ -7214,6 +7214,18 @@
     "serie": true
   },
   {
+    "titol": "Fa La La",
+    "codi": "falala",
+    "edat": "0",
+    "serie": true
+  },
+  {
+    "titol": "A jugar! Amb en Titó i els Fa La La",
+    "codi": "a-jugar-amb-en-tito-i-els-fa-la-la",
+    "edat": "0",
+    "serie": true
+  },
+  {
     "_comment": "----------------------------------------------------------------------------------------------------------------------------------",
     "titol": "13 anys... i un dia",
     "codi": "tretze-anys-i-un-dia",
