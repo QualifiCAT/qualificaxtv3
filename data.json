@@ -7116,6 +7116,104 @@
     "potser": "drogues lícites o il·lícites"
   },
   {
+    "titol": "Latituds ara!",
+    "codi": "latituds-ara",
+    "edat": "10",
+    "potser": "situacions angoixants",
+    "serie": true
+  },
+  {
+    "titol": "latituds Centreamèrica. Terra en litigi",
+    "codi": "6310760",
+    "edat": "7",
+    "potser": "situacions angoixants, discriminació i conductes incíviques"
+  },
+  {
+    "titol": "latituds Líban. Retrat de l'empoderament",
+    "codi": "6251727",
+    "edat": "7",
+    "potser": "situacions angoixants, drogues lícites o il·lícites i discriminació"
+  },
+  {
+    "titol": "latituds Líban. Retrat de l'empoderament -",
+    "codi": "6269752",
+    "edat": "7",
+    "potser": "situacions angoixants, drogues lícites o il·lícites i discriminació"
+  },
+  {
+    "titol": "latituds Colòmbia. L'hora de la veritat",
+    "codi": "6130771",
+    "edat": "13",
+    "potser": "violència i situacions angoixants"
+  },
+  {
+    "titol": "latituds Fogueres feministes, a Moçambic",
+    "codi": "6148173",
+    "edat": "10",
+    "potser": "violència i continguts sexuals"
+  },
+  {
+    "titol": "latituds Feminisme en moviment al Senegal",
+    "codi": "6189720",
+    "edat": "7",
+    "potser": "violència i discriminació"
+  },
+  {
+    "titol": "latituds Cimarronas. La lluita afrofeminista a Colòmbia",
+    "codi": "6192897",
+    "edat": "10",
+    "potser": "violència, continguts sexuals i situacions angoixants"
+  },
+  {
+    "titol": "latituds Comerç just, futur just",
+    "codi": "6301282",
+    "edat": "7",
+    "potser": "conductes incíviques"
+  },
+  {
+    "titol": "latituds Moçambic. Dones contra la crisi climàtica",
+    "codi": "6306304",
+    "edat": "0",
+    "potser": "situacions angoixants"
+  },
+  {
+    "titol": "latituds Gaza a Catalunya. Vides interrompudes, futurs en construcció",
+    "codi": "6361543",
+    "edat": "10",
+    "potser": "situacions angoixants"
+  },
+  {
+    "titol": "latituds Free tours, treballar per propines",
+    "codi": "6060362",
+    "edat": "0",
+    "potser": "NO RES"
+  },
+  {
+    "titol": "latituds Quan plou sobre mullat",
+    "codi": "6246794",
+    "edat": "10",
+    "potser": "continguts sexuals"
+  },
+  {
+    "titol": "latituds Nataxik (Memòria)",
+    "codi": "6252959",
+    "edat": "13",
+    "potser": "violència i situacions angoixants"
+  },
+  {
+    "titol": "latituds Nataxik (Memòria)",
+    "codi": "6252959",
+    "edat": "13",
+    "potser": "violència"
+  },
+  {
+    "titol": "GR Barcelona",
+    "codi": "gr-barcelona",
+    "edat": "13",
+    "potser": "drogues lícites o il·lícites",
+    "serie": true
+  },
+  {
     "_comment": "----------------------------------------------------------------------------------------------------------------------------------",
     "titol": "13 anys... i un dia",
     "codi": "tretze-anys-i-un-dia",
@@ -8298,6 +8396,12 @@
     "codi": "6440351",
     "edat": "13",
     "raons": "Al·lusions al consum de drogues il·lícites (marihuana), presentat de manera neutra"
+  },
+  {
+    "titol": "APM? 10/12/2026",
+    "codi": "6441596",
+    "edat": "10",
+    "raons": "Continguts sexuals ocasionals d'explicitació mitjana<br>Comentaris discriminatoris amb sanció neutra en un context humorístic<br>Llenguatge groller ocasional d'intensitat alta"
   },
   {
     "titol": "Arrietty i el món dels remenuts (2010)",
@@ -21777,6 +21881,12 @@
     "tv3": true
   },
   {
+    "titol": "Nit i dia 1x01 - N/N Home",
+    "codi": "5581496",
+    "edat": "13",
+    "raons": "Continguts sexuals freqüents d'explicitació mitjana<br>Llenguatge groller freqüent d'intensitat alta"
+  },
+  {
     "titol": "Nit i dia 1x09 - Violència de gènere",
     "codi": "5590541",
     "edat": "18",
@@ -23229,6 +23339,12 @@
   {
     "titol": "Polònia 03/12/2026",
     "codi": "6440401",
+    "edat": "13",
+    "raons": "Llenguatge groller freqüent d'intensitat alta"
+  },
+  {
+    "titol": "Polònia 10/12/2026",
+    "codi": "6441707",
     "edat": "13",
     "raons": "Llenguatge groller freqüent d'intensitat alta"
   },
