@@ -7226,6 +7226,12 @@
     "serie": true
   },
   {
+    "titol": "Orlando",
+    "codi": "6430983",
+    "edat": "10",
+    "potser": "violència i drogues lícites o il·lícites"
+  },
+  {
     "_comment": "----------------------------------------------------------------------------------------------------------------------------------",
     "titol": "13 anys... i un dia",
     "codi": "tretze-anys-i-un-dia",
@@ -14215,6 +14221,49 @@
     "edat": "13",
     "orig": "TP (ICEC: 16)",
     "raons": "Violència freqüent, versemblant, explícita, d'intensitat greu, no legitimada"
+  },
+  {
+    "titol": "Festival Òmnium de Cinema - Tres Mares",
+    "codi": "6438705",
+    "edat": "7",
+    "orig": "TP",
+    "raons": "Por i angoixa ocasional d'afectació mitjana"
+  },
+  {
+    "titol": "Festival Òmnium de Cinema - Geometria bàsica de la muntanya del Montsianell",
+    "codi": "6438723",
+    "edat": "10",
+    "orig": "TP",
+    "raons": "Por i angoixa reiterada d'afectació lleu"
+  },
+  {
+    "titol": "Festival Òmnium de Cinema - Còlera",
+    "codi": "6438724",
+    "edat": "13",
+    "orig": "TP",
+    "raons": "Llenguatge groller freqüent d'intensitat alta",
+    "mesinfo": "<b>Llenguatge groller</b><br>Es fan servir expressions com 'maricones', 'puta' i 'cojones' amb una intencionalitat intimidatòria i violenta.<br><br>Hi ha violència ocasional, versemblant, explícita, d'intensitat lleu i no legitimada. Hi ha situacions de por i angoixa freqüents d'afectació mitjana. Hi ha comportaments discriminatoris presentats de manera negativa."
+  },
+  {
+    "titol": "Festival Òmnium de Cinema - La filla d'elles",
+    "codi": "6438708",
+    "edat": "13",
+    "orig": "TP",
+    "raons": "Al·lusions al consum de drogues il·lícites (marihuana), presentat de manera neutra"
+  },
+  {
+    "titol": "Festival Òmnium de Cinema - Lluna de Sal",
+    "codi": "6438709",
+    "edat": "10",
+    "orig": "TP",
+    "raons": "Continguts sexuals ocasionals d'explicitació mitjana<br>Al·lusions al consum de drogues lícites (alcohol), presentat de manera neutra<br>Llenguatge groller ocasional d'intensitat alta"
+  },
+  {
+    "titol": "Festival Òmnium de Cinema - El jardí del diable",
+    "codi": "6438725",
+    "edat": "10",
+    "orig": "TP",
+    "raons": "Consum de drogues lícites (alcohol, tabac), presentat de manera neutra"
   },
   {
     "titol": "FIC-CAT",
