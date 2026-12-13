@@ -14,7 +14,7 @@
   {
     "titol": "xd",
     "codi": "contenidors",
-    "edat": ["sense-ficcio", "30-minuts", "60-minuts", "el-monoleg-de-lany", "premis-gaudi-audio", "premis-gaudi", "el-documental", "catalunya-aixeca-el-telo", "punt-de-no-retorn", "sala-33", "el-convidat", "daquidalla", "sputnik", "cronos", "el-disc-de-la-marato", "marato"]
+    "edat": ["sense-ficcio", "30-minuts", "60-minuts", "el-monoleg-de-lany", "premis-gaudi-audio", "premis-gaudi", "el-documental", "catalunya-aixeca-el-telo", "punt-de-no-retorn", "sala-33", "el-convidat", "daquidalla", "sputnik", "cronos", "el-disc-de-la-marato"]
   },
   {
     "_comment": "tota la història que s'ha de fer per a les col·leccions",
@@ -7242,6 +7242,61 @@
     "codi": "6431439",
     "edat": "7",
     "potser": "continguts sexuals, situacions angoixants i llenguatge groller"
+  },
+  {
+    "titol": "Aniré on vagis tu",
+    "codi": "6414602",
+    "edat": "10",
+    "potser": "drogues lícites o il·lícites i llenguatge groller"
+  },
+  {
+    "titol": "L'amor troba apartament",
+    "codi": "6340895",
+    "edat": "13",
+    "potser": "violència"
+  },
+  {
+    "titol": "Amanda",
+    "codi": "6421413",
+    "edat": "13",
+    "potser": "drogues lícites o il·lícites"
+  },
+  {
+    "titol": "eldocu Pestiferus lupus",
+    "codi": "6407878",
+    "edat": "7",
+    "potser": "situacions angoixants"
+  },
+  {
+    "titol": "eldocu Pestiferus lupus",
+    "codi": "6407878",
+    "edat": "7",
+    "potser": "situacions angoixants"
+  },
+  {
+    "titol": "eldocu Imade",
+    "codi": "6434856",
+    "edat": "10",
+    "potser": "drogues lícites o il·lícites"
+  },
+  {
+    "titol": "eldocu Walter Benjamin, l'aura del camí",
+    "codi": "6386671",
+    "edat": "7",
+    "potser": "situacions angoixants"
+  },
+  {
+    "titol": "eldocu Amor en temps d'Alzheimer",
+    "codi": "6431463",
+    "edat": "10",
+    "potser": "situacions angoixants i drogues lícites o il·lícites"
+  },
+  {
+    "titol": "La Marató de 3Cat",
+    "codi": "marato",
+    "edat": "10",
+    "potser": "situacions angoixants, drogues lícites o il·lícites i llenguatge groller",
+    "serie": true
   },
   {
     "_comment": "----------------------------------------------------------------------------------------------------------------------------------",
@@ -27507,7 +27562,7 @@
   },
   {
     "titol": "VOC - Festival Òmnium de Curtmetratges",
-    "codi": "20130",
+    "codi": "voc",
     "edat": "18",
     "orig": "16",
     "serie": true,
