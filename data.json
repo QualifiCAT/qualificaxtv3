@@ -323,6 +323,11 @@
     "edat": "18"
   },
   {
+    "titol": "La Marató de 3Cat Què són les malalties neuro?",
+    "codi": "6441547PASSA",
+    "edat": "10"
+  },
+  {
     "titol": "col·lecció crackòvia aixeca passions",
     "codi": "32850",
     "edat": "13"
@@ -7292,11 +7297,71 @@
     "potser": "situacions angoixants i drogues lícites o il·lícites"
   },
   {
+    "titol": "El retorn de Carles Puigdemont",
+    "codi": "6442040",
+    "edat": "0",
+    "potser": "INFORMATIU"
+  },
+  {
+    "titol": "Happy feet 2",
+    "codi": "6431436",
+    "edat": "7",
+    "potser": "violència, continguts sexuals, situacions angoixants i llenguatge groller"
+  },
+  {
     "titol": "La Marató de 3Cat",
     "codi": "marato",
     "edat": "10",
     "potser": "situacions angoixants, drogues lícites o il·lícites i llenguatge groller",
     "serie": true
+  },
+  {
+    "titol": "píndola marató 3cat 2026 el dol",
+    "codi": "6441838",
+    "edat": "10",
+    "potser": "situacions angoixants"
+  },
+  {
+    "titol": "píndola marató 3cat 2026 el diagnòstic",
+    "codi": "6441833",
+    "edat": "10",
+    "potser": "situacions angoixants"
+  },
+  {
+    "titol": "píndola marató 3cat 2026 què és cuidar",
+    "codi": "6441834",
+    "edat": "10",
+    "potser": "situacions angoixants"
+  },
+  {
+    "titol": "píndola marató 3cat 2026 diagnòstic d'un fill",
+    "codi": "6441835",
+    "edat": "10",
+    "potser": "situacions angoixants"
+  },
+  {
+    "titol": "píndola marató 3cat 2026 a casa o a un centre",
+    "codi": "6441836",
+    "edat": "10",
+    "potser": "situacions angoixants"
+  },
+  {
+    "titol": "píndola marató 3cat 2026 qui et cuida a tu",
+    "codi": "6441837",
+    "edat": "10",
+    "potser": "situacions angoixants"
+  },
+  {
+    "titol": "píndola marató 3cat 2026 cuidar un fill",
+    "codi": "6441839",
+    "edat": "10",
+    "potser": "situacions angoixants"
+  },
+  {
+    "titol": "píndola marató 3cat 2026 la relació amb el fill",
+    "codi": "6441840",
+    "edat": "10",
+    "potser": "situacions angoixants"
   },
   {
     "_comment": "----------------------------------------------------------------------------------------------------------------------------------",
