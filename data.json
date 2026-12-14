@@ -371,55 +371,55 @@
   },
   {
     "titol": "Conan",
-    "codi": "conan-el-nen-del-futur",
+    "codi": "conan-el-nen-del-futurPASSA",
     "edat": "10",
     "serie": true
   },
   {
     "titol": "Projecte Beta",
-    "codi": "projecte-beta",
+    "codi": "projecte-betaPASSA",
     "edat": "10",
     "serie": true
   },
   {
     "titol": "Doraemon, el gat còsmic",
-    "codi": "doraemon-el-gat-cosmic",
+    "codi": "doraemon-el-gat-cosmicPASSA",
     "edat": "7",
     "serie": true
   },
   {
     "titol": "Betapodcast",
-    "codi": "beta",
+    "codi": "betaPASSA",
     "edat": "7",
     "serie": true
   },
   {
     "titol": "Quico (de l'1 al 26)",
-    "codi": "quico",
+    "codi": "quicoPASSA",
     "edat": "10",
     "serie": true
   },
   {
     "titol": "Aliança Cruïlla",
-    "codi": "cruilla",
+    "codi": "cruillaPASSA",
     "edat": "13",
     "serie": true
   },
   {
     "titol": "Pastors i ramats: un món que se'n va",
-    "codi": "pastors_i_ramats",
+    "codi": "pastors_i_ramatsPASSA",
     "edat": "10",
     "serie": true
   },
   {
     "titol": "Quan arribin els marcians",
-    "codi": "marcians",
+    "codi": "marciansPASSA",
     "edat": "13",
     "serie": true
   },
   {
     "titol": "La Marató de TV3",
-    "codi": "marato",
+    "codi": "maratoPASSA",
     "edat": "10",
     "serie": true
   },
@@ -7455,6 +7455,12 @@
     "codi": "6132670",
     "edat": "7",
     "potser": "llenguatge groller"
+  },
+  {
+    "titol": "La via Maragall",
+    "codi": "6442342",
+    "edat": "7",
+    "potser": "situacions angoixants"
   },
   {
     "_comment": "----------------------------------------------------------------------------------------------------------------------------------",
