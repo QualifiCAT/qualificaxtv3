@@ -7408,10 +7408,10 @@
     "potser": "situacions angoixants"
   },
   {
-    "titol": "El llegat Maragall",
+    "titol": "El llegat Maragall: una manera de fer política",
     "codi": "6442091",
     "edat": "0",
-    "raons": "Programa informatiu"
+    "raons": "situacions angoixants"
   },
   {
     "titol": "Retorn de Carles Puigdemont",
@@ -7443,6 +7443,18 @@
     "codi": "5623959",
     "edat": "10",
     "potser": "continguts sexuals i drogues lícites o il·lícites"
+  },
+  {
+    "titol": "30' Aquells dies de glòria",
+    "codi": "6442346",
+    "edat": "10",
+    "potser": "drogues lícites o il·lícites"
+  },
+  {
+    "titol": "eldocu La ciutat de tothom",
+    "codi": "6132670",
+    "edat": "7",
+    "potser": "llenguatge groller"
   },
   {
     "_comment": "----------------------------------------------------------------------------------------------------------------------------------",
