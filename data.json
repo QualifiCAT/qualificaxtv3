@@ -7374,6 +7374,61 @@
     "potser": "situacions angoixants"
   },
   {
+    "titol": "investidura maragall",
+    "codi": "5720726",
+    "edat": "0",
+    "raons": "Programa informatiu"
+  },
+  {
+    "titol": "torn de preguntes maragall",
+    "codi": "168403165",
+    "edat": "0",
+    "raons": "Programa informatiu"
+  },
+  {
+    "titol": "primera entrevista maragall",
+    "codi": "134805787",
+    "edat": "0",
+    "raons": "Programa informatiu"
+  },
+  {
+    "titol": "Entre línies Maragall de prop",
+    "codi": "6077236",
+    "edat": "0",
+    "potser": "situacions angoixants"
+  },
+  {
+    "titol": "El llegat Maragall",
+    "codi": "6442091",
+    "edat": "0",
+    "raons": "Programa informatiu"
+  },
+  {
+    "titol": "Retorn de Carles Puigdemont",
+    "codi": "6442040",
+    "edat": "0",
+    "raons": "Programa informatiu"
+  },
+  {
+    "titol": "Ho sabia",
+    "codi": "6441501",
+    "edat": "10",
+    "potser": "drogues lícites o il·lícites"
+  },
+  {
+    "titol": "Jaume I, memòria d'un rei",
+    "codi": "3082191",
+    "edat": "7",
+    "potser": "violència, continguts sexuals i situacions angoixants"
+  },
+  {
+    "titol": "El paisatge favorit de Catalunya",
+    "codi": "el-paisatge-favorit-de-catalunya",
+    "edat": "13",
+    "potser": "drogues lícites o il·lícites",
+    "serie": true
+  },
+  {
     "_comment": "----------------------------------------------------------------------------------------------------------------------------------",
     "titol": "13 anys... i un dia",
     "codi": "tretze-anys-i-un-dia",
