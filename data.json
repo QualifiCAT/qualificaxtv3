@@ -7468,6 +7468,12 @@
     "potser": "drogues lícites o il·lícites"
   },
   {
+    "titol": "30' Aquells dies de glòria extended",
+    "codi": "4185490",
+    "edat": "10",
+    "potser": "drogues lícites o il·lícites"
+  },
+  {
     "titol": "eldocu La ciutat de tothom",
     "codi": "6132670",
     "edat": "7",
@@ -7490,6 +7496,18 @@
     "codi": "6377912",
     "edat": "10",
     "potser": "continguts sexuals, drogues lícites o il·lícites i llenguatge groller"
+  },
+  {
+    "titol": "Mentre siguis amb mi",
+    "codi": "6374174",
+    "edat": "10",
+    "potser": "situacions angoixants"
+  },
+  {
+    "titol": "Ferides del passat",
+    "codi": "6422799",
+    "edat": "13",
+    "potser": "continguts sexuals"
   },
   {
     "_comment": "----------------------------------------------------------------------------------------------------------------------------------",
