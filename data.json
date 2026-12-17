@@ -5331,20 +5331,6 @@
     "potser": "llenguatge groller"
   },
   {
-    "titol": "Emocionari il·lustrat",
-    "codi": "emocionari-illustrat",
-    "edat": "13",
-    "potser": "continguts sexuals",
-    "serie": true
-  },
-  {
-    "titol": "Emocionari il·lustrat",
-    "codi": "emocionari-illustrat",
-    "edat": "13",
-    "potser": "continguts sexuals",
-    "serie": true
-  },
-  {
     "titol": "Philippe Echaroux, il·luminar el món",
     "codi": "philippe-echaroux-illuminar-el-mon",
     "edat": "7",
@@ -13326,6 +13312,21 @@
     "peli": true,
     "3cat": true,
     "raons": "Violència freqüent, versemblant, no explícita, d'intensitat greu, no legitimada<br>Llenguatge groller freqüent d'intensitat alta"
+  },
+  {
+    "titol": "Emocionari il·lustrat",
+    "codi": "emocionari-illustrat",
+    "edat": "18",
+    "orig": "TP (un episodi: 16)",
+    "serie": true
+  },
+  {
+    "titol": "Emocionari il·lustrat 2x04 - El desig",
+    "codi": "6440220",
+    "edat": "18",
+    "orig": "16",
+    "raons": "Continguts sexuals freqüents d'explicitació alta",
+    "mesinfo": "<b>Sexe</b><br>Es mostren freqüentment il·lustracions que mostren explícitament activitats sexuals, com ara penetració, sexe oral i masturbació, amb genitals visibles. També es fan referències verbals reiterades d'explicitació mitjana.<br><br>Hi ha al·lusions a situacions de discriminació (masclisme) amb sanció negativa."
   },
   {
     "titol": "En boca de todos",
