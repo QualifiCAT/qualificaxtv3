@@ -7508,6 +7508,12 @@
     "potser": "violència, situacions angoixants, drogues lícites o il·lícites, discriminació i llenguatge groller"
   },
   {
+    "titol": "CENTx100",
+    "codi": "cent-x-100",
+    "edat": "10",
+    "serie": true
+  },
+  {
     "_comment": "----------------------------------------------------------------------------------------------------------------------------------",
     "titol": "13 anys... i un dia",
     "codi": "tretze-anys-i-un-dia",
@@ -8696,6 +8702,12 @@
     "codi": "6441596",
     "edat": "10",
     "raons": "Continguts sexuals ocasionals d'explicitació mitjana<br>Comentaris discriminatoris amb sanció neutra en un context humorístic<br>Llenguatge groller ocasional d'intensitat alta"
+  },
+  {
+    "titol": "APM? 17/12/2026",
+    "codi": "6443119",
+    "edat": "13",
+    "raons": "Continguts sexuals freqüents d'explicitació mitjana<br>Al·lusions al consum de drogues il·lícites (marihuana), presentat de manera neutra<br>Llenguatge groller freqüent d'intensitat alta"
   },
   {
     "titol": "Arrietty i el món dels remenuts (2010)",
@@ -23723,6 +23735,12 @@
     "codi": "6441707",
     "edat": "13",
     "raons": "Llenguatge groller freqüent d'intensitat alta"
+  },
+  {
+    "titol": "Polònia 17/12/2026",
+    "codi": "6443169",
+    "edat": "10",
+    "raons": "Llenguatge groller ocasional d'intensitat alta"
   },
   {
     "titol": "Pop, la ciutat de paper",
