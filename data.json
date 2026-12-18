@@ -7514,6 +7514,24 @@
     "serie": true
   },
   {
+    "titol": "L'extraordinari viatge de T. S. Spivet",
+    "codi": "6440829",
+    "edat": "10",
+    "potser": "violència, situacions angoixants, drogues lícites o il·lícites, llenguatge groller i conductes incíviques"
+  },
+  {
+    "titol": "Un per a tots",
+    "codi": "6242376",
+    "edat": "10",
+    "potser": "situacions angoixants, drogues lícites o il·lícites i llenguatge groller"
+  },
+  {
+    "titol": "Em dic Goa",
+    "codi": "em-dic-goa-audio",
+    "edat": "10",
+    "serie": true
+  },
+  {
     "_comment": "----------------------------------------------------------------------------------------------------------------------------------",
     "titol": "13 anys... i un dia",
     "codi": "tretze-anys-i-un-dia",
