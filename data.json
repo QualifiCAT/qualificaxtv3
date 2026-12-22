@@ -7592,6 +7592,48 @@
     "potser": "situacions angoixants, discriminació i llenguatge groller"
   },
   {
+    "titol": "Molly's game",
+    "codi": "6431448",
+    "edat": "13",
+    "potser": "violència, drogues lícites o il·lícites i llenguatge groller"
+  },
+  {
+    "titol": "Doraemon: La gran evasió de la Formigonera",
+    "codi": "6417347",
+    "edat": "7",
+    "potser": "violència i situacions angoixants"
+  },
+  {
+    "titol": "Doraemon: La gran batalla! Gats robot contra gossos robot",
+    "codi": "6416347",
+    "edat": "7",
+    "potser": "violència i llenguatge groller"
+  },
+  {
+    "titol": "Doraemon: En Nobita i la reina emmascarada",
+    "codi": "6417509",
+    "edat": "7",
+    "potser": "violència, situacions angoixants i conductes incíviques"
+  },
+  {
+    "titol": "Doraemon: El teixó colossal d'una nit d'estiu",
+    "codi": "6416343",
+    "edat": "7",
+    "potser": "situacions angoixants"
+  },
+  {
+    "titol": "Doraemon: Corre, Doraemon! El gran premi galàctic",
+    "codi": "6416505",
+    "edat": "7",
+    "potser": "situacions angoixants, llenguatge groller i conductes incíviques"
+  },
+  {
+    "titol": "Doraemon: 100 milles de viatge subterrani",
+    "codi": "6417353",
+    "edat": "7",
+    "potser": "violència i situacions angoixants"
+  },
+  {
     "_comment": "----------------------------------------------------------------------------------------------------------------------------------",
     "titol": "13 anys... i un dia",
     "codi": "tretze-anys-i-un-dia",
@@ -12053,6 +12095,17 @@
     "sx3": true,
     "raons": "Violència freqüent, versemblant, no explícita, d'intensitat lleu, no legitimada",
     "mesinfo": "<b>Violència</b><br>Una dona rep un tret de bala al braç i perd sang i, en llençar-se a un riu, rep un tret al pit (es veu a càmera lenta com li surt la bala) i al cap. Una dona és segrestada després de rebre un cop sec per sorpresa. Una dona és segrestada després de ser sorpresa per dos homes, que l'obliguen a inhalar un somnífer. Un home és sorprès a la seva cambra i és forçat a inhalar un verí; més tard, unes imatges mostren com aquesta persona es pren una pastilla i cau desplomada a terra, i s'insinua que podria ser un suïcidi. Un home rep un tret d'un franctirador, però no mor. Algunes de les escenes anteriors es repeteixen, o es reprenen, en diferents moments de l'obra. Hi ha altres escenes de violència involucrant cops, amenaces amb pistola o explosions; en alguns casos, els actes els perpretren els protagonistes com a defensa pròpia.<br><br>Hi ha situacions freqüents que poden provocar por o angoixa amb una afectació mitjana. Hi ha llenguatge groller ocasional d'intensitat baixa ('merda', 'idiota'). Hi ha consum de drogues lícites (tabac i alcohol), amb presentació negativa dels seus efectes o per part d'antagonistes. Hi ha situacions de masclisme i racisme, sancionades negativament encara que, en una ocasió, es fa broma sobre l'aparença física d'un home, i es diu vehement que una dona 'és' un home per tal de desemmascarar un home infiltrat en una organització."
+  },
+  {
+    "titol": "El detectiu Conan: Compte enrere cap al cel (2001)",
+    "codi": "6441500",
+    "edat": "13",
+    "orig": "12 (prèviament: 13, 10)",
+    "imdb": "tt27521477",
+    "peli": true,
+    "sx3": true,
+    "raons": "Violència freqüent, versemblant, no explícita, d'intensitat greu, no legitimada<br>Por i angoixa reiterada d'afectació mitjana<br>(Qualificació oficial del CAC)",
+    "mesinfo": "El següent contingut està extret de l'informe 44/2012 de l'Àrea de Continguts del CAC.<br><br><b>Violència</b><br>En la pel·lícula es produeixen tres assassinats que es van recreant repetidament a mida que es van trobant proves i la resolució del conflicte avança. També hi ha presència freqüent d’armes de foc i armes blanques.<br><br><b>Por i angoixa</b><br>El fil conductor de la sèrie és el misteri i la resolució de crims violents i els protagonistes de la trama són infants. En el tram final de la pel·lícula es produeix un atemptat terrorista a les torres bessones de Tama oest i els infants queden atrapats pel foc fins que són salvats.<br><br>Es detecta la presència de consum de drogues lícites (tabac i alcohol) presentat de manera neutra, atès que diversos personatges fumen o beuen alcohol sense que hi hagi cap sanció dins el relat."
   },
   {
     "titol": "El detectiu Conan: Història d'amor a la comissaria (2022)",
