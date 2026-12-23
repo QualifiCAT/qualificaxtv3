@@ -6019,6 +6019,27 @@
     "serie": true
   },
   {
+    "titol": "Telenotícies migdia",
+    "codi": "telenoticies",
+    "edat": "0",
+    "potser": "INFORMATIU",
+    "serie": true
+  },
+  {
+    "titol": "Telenotícies vespre",
+    "codi": "telenoticies",
+    "edat": "0",
+    "potser": "INFORMATIU",
+    "serie": true
+  },
+  {
+    "titol": "Telenotícies comarques",
+    "codi": "telenoticies",
+    "edat": "0",
+    "potser": "INFORMATIU",
+    "serie": true
+  },
+  {
     "titol": "Eleccions generals 2026 29N",
     "codi": "eleccions-generals-2026-29n-tv",
     "edat": "0",
@@ -6028,6 +6049,13 @@
   {
     "titol": "Notícies 3CatInfo",
     "codi": "noticies-3catinfo",
+    "edat": "0",
+    "potser": "INFORMATIU",
+    "serie": true
+  },
+  {
+    "titol": "3CatInfo en aranés",
+    "codi": "3catinfo-en-aranes",
     "edat": "0",
     "potser": "INFORMATIU",
     "serie": true
@@ -7668,6 +7696,55 @@
     "titol": "Mix 97",
     "codi": "mix-97",
     "edat": "13",
+    "serie": true
+  },
+  {
+    "titol": "El Mic i els seus amics",
+    "codi": "mic",
+    "edat": "0",
+    "serie": true
+  },
+  {
+    "titol": "Mic",
+    "codi": "mic",
+    "edat": "0",
+    "serie": true
+  },
+  {
+    "titol": "La Patrulla Peluda",
+    "codi": "la-patrulla-peluda",
+    "edat": "0",
+    "serie": true
+  },
+  {
+    "titol": "L'abella Maia",
+    "codi": abella-maia",
+    "edat": "0",
+    "serie": true
+  },
+  {
+    "titol": "Wonderblocks",
+    "codi": "wonderblocks",
+    "edat": "0",
+    "serie": true
+  },
+  {
+    "titol": "La tropa del corral",
+    "codi": "la-tropa-del-corral",
+    "edat": "0",
+    "serie": true
+  },
+  {
+    "titol": "La tropa del corral",
+    "codi": "la-tropa-del-corral",
+    "edat": "0",
+    "serie": true
+  },
+  {
+    "titol": "Pau Casals",
+    "codi": "pau-casals",
+    "edat": "10",
+    "potser": "violència, situacions angoixants i drogues lícites o il·lícites",
     "serie": true
   },
   {
@@ -20583,8 +20660,8 @@
     "raons": "Conductes i valors incívics amb sanció neutra"
   },
   {
-    "titol": "Les Tres Bessones",
-    "codi": "les-tres-bessones",
+    "titol": "Les Tres Bessones (1995-2003)",
+    "codi": "les-tres-bessones-1995-2003",
     "edat": "7",
     "orig": "TP",
     "potser": "situacions angoixants, drogues lícites o il·lícites i llenguatge groller",
@@ -20593,21 +20670,21 @@
     "sx3": true
   },
   {
-    "titol": "Les Tres Bessones 1x16 - Les Tres Bessones i la Bella Dorment",
+    "titol": "Les Tres Bessones (1995-2003) 1x16 - Les Tres Bessones i la Bella Dorment",
     "codi": "5479112",
     "edat": "7",
     "raons": "Consum de drogues lícites (tabac), presentat de manera negativa<br>Llenguatge groller ocasional d'intensitat baixa",
     "mesinfo": "<b>Drogues</b><br>Un personatge negatiu apareix fumant diverses vegades.<br><br><b>Llenguatge groller</b><br>Les nenes diuen, referint-se a una dona: 'mala pècora'. També es diu 'desgraciat' i 'babau'.<br><br>Hi ha situacions ocasionals de por i angoixa d'afectació lleu. Hi ha violència ocasional, irreal, explícita, molt lleu i no legitimada."
   },
   {
-    "titol": "Les Tres Bessones 2x04 - Les Tres Bessones i el taller de Gaudí",
+    "titol": "Les Tres Bessones (1995-2003) 2x04 - Les Tres Bessones i el taller de Gaudí",
     "codi": "5443031",
     "edat": "0",
     "raons": "Por i angoixa ocasional d'afectació lleu",
     "mesinfo": "<b>Por i angoixa</b><br>Les protagonistes es posen en perill quan, volant en globus, unes xemeneies cobren vida i les intenten fer caure atacant-les amb fum. En una altra escena, un home s'imagina que unes ombres amb forma de serp el persegueixen. Rescaten l'home, dient que se'l van trobar 'mig mort'. S'inclou un avançament amb algunes escenes de por del següent episodi.<br><br>Es fan bromes ocasionals sobre el pes d'un dels personatges. Un home breument exclama 'quines cuixes' observant un espectacle de dansa. En una escena, un home dormilega rep un clatellot. Un home apareix breument fumant durant els crèdits."
   },
   {
-    "titol": "Les Tres Bessones 2x05 - Les Tres Bessones i els fantasmes de la Pedrera",
+    "titol": "Les Tres Bessones (1995-2003) 2x05 - Les Tres Bessones i els fantasmes de la Pedrera",
     "codi": "5443033",
     "edat": "7",
     "raons": "Por i angoixa freqüent d'afectació lleu",
