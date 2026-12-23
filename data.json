@@ -423,6 +423,12 @@
     "serie": true
   },
   {
+    "titol": "Doraemon",
+    "codi": "doraemon-el-gat-cosmicPASSA",
+    "edat": "7",
+    "serie": true
+  },
+  {
     "titol": "Betapodcast",
     "codi": "betaPASSA",
     "edat": "7",
