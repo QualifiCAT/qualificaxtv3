@@ -7665,6 +7665,12 @@
     "potser": "violència, situacions angoixants i drogues lícites o il·lícites"
   },
   {
+    "titol": "Mix 97",
+    "codi": "mix-97",
+    "edat": "13",
+    "serie": true
+  },
+  {
     "_comment": "----------------------------------------------------------------------------------------------------------------------------------",
     "titol": "13 anys... i un dia",
     "codi": "tretze-anys-i-un-dia",
@@ -21398,14 +21404,14 @@
     "codi": "6377536",
     "edat": "7",
     "raons": "Llenguatge groller ocasional d'intensitat baixa",
-    "mesinfo": "<b>Llenguatge groller</b><br>Es diu 'idiota', 'cagar-la', 'hòstia', 'va parir' i 'fot-li' algunes vegades cadascuna."
+    "mesinfo": "<b>Llenguatge groller</b><br>Es diu 'idiota', 'cagar-la', 'hòstia', 'va parir' i 'fot-li' algunes vegades cadascuna.<br><br>(S'inclouen imatges generades per intel·ligència artificial.)"
   },
   {
     "titol": "Manduka Duo 1x02 - Aperitius casolans guanyadors d'un Òscar",
     "codi": "6377545",
     "edat": "7",
     "raons": "Llenguatge groller ocasional d'intensitat baixa",
-    "mesinfo": "<b>Llenguatge groller</b><br>Es diu 'l'hem cagat' i 'fot-li' una vegada cadascuna."
+    "mesinfo": "<b>Llenguatge groller</b><br>Es diu 'l'hem cagat' i 'fot-li' una vegada cadascuna.<br><br>(S'inclouen imatges generades per intel·ligència artificial.)"
   },
   {
     "titol": "Manduka family",
