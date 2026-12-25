@@ -22547,19 +22547,19 @@
     "titol": "Nit i dia 1x06 - Carnaval",
     "codi": "5587639",
     "edat": "13",
-    "raons": "Continguts sexuals freqüents d'explicitació mitjana<br>Por i angoixa reiterada d'afectació mitjana<br>Al·lusions al consum de drogues lícites (alcohol) i il·lícites (cocaïna), presentats de manera negativa<br>Llenguatge groller freqüent d'intensitat alta"
+    "raons": "Continguts sexuals freqüents d'explicitació mitjana<br>Por i angoixa reiterada d'afectació mitjana<br>Al·lusions al consum de drogues lícites (alcohol) i il·lícites (cocaïna), presentat de manera negativa<br>Llenguatge groller freqüent d'intensitat alta"
   },
   {
     "titol": "Nit i dia 1x07 - Munchausen",
     "codi": "5589024",
     "edat": "13",
-    "raons": "Violència freqüent, versemblant, no explícita, d'intensitat greu, no legitimada<br>Al·lusions al consum de drogues lícites (alcohol, tabac) i il·lícites (marihuana), presentats de manera negativa<br>Llenguatge groller freqüent d'intensitat alta"
+    "raons": "Violència freqüent, versemblant, no explícita, d'intensitat greu, no legitimada<br>Al·lusions al consum de drogues lícites (alcohol, tabac) i il·lícites (marihuana), presentat de manera negativa<br>Llenguatge groller freqüent d'intensitat alta"
   },
   {
     "titol": "Nit i dia 1x08 - Anatomia d'un crim",
     "codi": "5590003",
     "edat": "13",
-    "raons": "Violència ocasional, versemblant, explícita, d'intensitat greu, no legitimada<br>Por i angoixa freqüent d'afectació alta<br>Consum de drogues lícites (alcohol) i il·lícites (marihuana), presentats de manera neutra"
+    "raons": "Violència ocasional, versemblant, explícita, d'intensitat greu, no legitimada<br>Por i angoixa freqüent d'afectació alta<br>Consum de drogues lícites (alcohol) i il·lícites (marihuana), presentat de manera neutra"
   },
   {
     "titol": "Nit i dia 1x09 - Violència de gènere",
@@ -22602,6 +22602,24 @@
     "codi": "5663834",
     "edat": "18",
     "raons": "Violència ocasional, versemblant, explícita, d'intensitat molt greu, no legitimada<br>Por i angoixa reiterada d'afectació alta"
+  },
+  {
+    "titol": "Nit i dia 2x03 - Intocables",
+    "codi": "5664599",
+    "edat": "13",
+    "raons": "Violència ocasional, versemblant, explícita, d'intensitat greu, no legitimada"
+  },
+  {
+    "titol": "Nit i dia 2x04 - Jocs",
+    "codi": "5666406",
+    "edat": "13",
+    "raons": "Violència ocasional, versemblant, explícita, d'intensitat greu, no legitimada<br>Continguts sexuals ocasionals d'explicitació alta<br>Por i angoixa reiterada d'afectació mitjana<br>Consum de drogues lícites (alcohol) i il·lícites (heroïna), presentat de manera neutra i negativa respectivament<br>Llenguatge groller freqüent d'intensitat alta"
+  },
+  {
+    "titol": "Nit i dia 2x05 - Escacs",
+    "codi": "5668037",
+    "edat": "13",
+    "raons": "Violència ocasional, versemblant, explícita, d'intensitat greu, no legitimada<br>Continguts sexuals freqüents d'explicitació mitjana<br>Por i angoixa reiterada d'afectació mitjana<br>Abús de drogues lícites (alcohol) i consum de drogues il·lícites (marihuana), presentat de manera negativa<br>Llenguatge groller freqüent d'intensitat alta"
   },
   {
     "titol": "Nits sense ficció",
