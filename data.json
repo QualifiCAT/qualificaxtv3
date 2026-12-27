@@ -7778,6 +7778,42 @@
     "potser": "drogues lícites o il·lícites"
   },
   {
+    "titol": "39+1",
+    "codi": "39mes1-audio",
+    "edat": "13",
+    "serie": true
+  },
+  {
+    "titol": "Pànic",
+    "codi": "panic",
+    "edat": "13",
+    "serie": true
+  },
+  {
+    "titol": "1714",
+    "codi": "1714",
+    "edat": "13",
+    "serie": true
+  },
+  {
+    "titol": "Variables ocultes: a l'ombra de la lluna",
+    "codi": "variables-ocultes-a-lombra-de-la-lluna",
+    "edat": "13",
+    "serie": true
+  },
+  {
+    "titol": "Crims, el jurat",
+    "codi": "crims-el-jurat",
+    "edat": "13",
+    "serie": true
+  },
+  {
+    "titol": "AP-7, la narcopista",
+    "codi": "ap7-la-narcopista",
+    "edat": "13",
+    "serie": true
+  },
+  {
     "_comment": "----------------------------------------------------------------------------------------------------------------------------------",
     "titol": "13 anys... i un dia",
     "codi": "tretze-anys-i-un-dia",
@@ -22654,6 +22690,12 @@
     "codi": "5668037",
     "edat": "13",
     "raons": "Violència ocasional, versemblant, explícita, d'intensitat greu, no legitimada<br>Continguts sexuals freqüents d'explicitació mitjana<br>Por i angoixa reiterada d'afectació mitjana<br>Abús de drogues lícites (alcohol) i consum de drogues il·lícites (marihuana), presentat de manera negativa<br>Llenguatge groller freqüent d'intensitat alta"
+  },
+  {
+    "titol": "Nit i dia 2x06 - Vida privada",
+    "codi": "5669316",
+    "edat": "13",
+    "raons": "Violència freqüent, versemblant, explícita, d'intensitat greu, legitimada<br>Continguts sexuals freqüents d'explicitació mitjana<br>Por i angoixa reiterada d'afectació mitjana<br>Abús de drogues lícites (alcohol) i consum de tabac, presentat de manera neutra<br>Llenguatge groller freqüent d'intensitat alta"
   },
   {
     "titol": "Nits sense ficció",
