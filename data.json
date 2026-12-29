@@ -7862,6 +7862,13 @@
     "potser": "violència, continguts sexuals i llenguatge groller"
   },
   {
+    "titol": "Terra de fortuna",
+    "codi": "terra-de-fortuna",
+    "edat": "13",
+    "potser": "drogues lícites o il·lícites",
+    "serie": true
+  },
+  {
     "_comment": "----------------------------------------------------------------------------------------------------------------------------------",
     "titol": "13 anys... i un dia",
     "codi": "tretze-anys-i-un-dia",
