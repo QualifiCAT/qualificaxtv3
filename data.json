@@ -7856,6 +7856,12 @@
     "potser": "drogues lícites o il·lícites"
   },
   {
+    "titol": "SF / Els concerts de la Transició",
+    "codi": "6444066",
+    "edat": "10",
+    "potser": "violència, continguts sexuals i llenguatge groller"
+  },
+  {
     "_comment": "----------------------------------------------------------------------------------------------------------------------------------",
     "titol": "13 anys... i un dia",
     "codi": "tretze-anys-i-un-dia",
@@ -22738,6 +22744,12 @@
     "codi": "5669316",
     "edat": "13",
     "raons": "Violència freqüent, versemblant, explícita, d'intensitat greu, legitimada<br>Continguts sexuals freqüents d'explicitació mitjana<br>Por i angoixa reiterada d'afectació mitjana<br>Abús de drogues lícites (alcohol) i consum de tabac, presentat de manera neutra<br>Llenguatge groller freqüent d'intensitat alta"
+  },
+  {
+    "titol": "Nit i dia 2x07 - Catàstrofe",
+    "codi": "5669924",
+    "edat": "13",
+    "raons": "Violència ocasional, versemblant, explícita, d'intensitat greu, no legitimada<br>Por i angoixa reiterada d'afectació mitjana<br>Llenguatge groller freqüent d'intensitat alta"
   },
   {
     "titol": "Nits sense ficció",
