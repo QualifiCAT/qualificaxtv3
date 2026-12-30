@@ -7869,6 +7869,12 @@
     "serie": true
   },
   {
+    "titol": "Els barrufets (3D)",
+    "codi": "els-barrufets",
+    "edat": "7",
+    "serie": true
+  },
+  {
     "_comment": "----------------------------------------------------------------------------------------------------------------------------------",
     "titol": "13 anys... i un dia",
     "codi": "tretze-anys-i-un-dia",
@@ -20808,11 +20814,58 @@
     "raons": "Conductes i valors incívics amb sanció neutra"
   },
   {
+    "titol": "Les Tres Bessones",
+    "codi": "les-tres-bessones",
+    "edat": "0",
+    "orig": "TP",
+    "serie": true,
+    "sx3": true
+  },
+  {
+    "titol": "Les Tres Bessones 1x01 - El desordre de contes",
+    "codi": "6442531",
+    "edat": "0",
+    "mesinfo": "Es presenten conductes i valors incívics (malifetes còmiques, mandra per fer les feines de la llar o els deures) amb una sanció negativa en el relat d'una manera fàcilment comprensible per a infants de molt poca edat i en un context irreal."
+  },
+  {
+    "titol": "Les Tres Bessones 1x02 - Amelia Earheart",
+    "codi": "6444743",
+    "edat": "0",
+    "raons": "Por i angoixa ocasional d'afectació lleu",
+    "mesinfo": "<b>Por i angoixa</b><br>Les bessones viatgen en una avioneta que té turbulències i temen estavellar-se, però la resolució és ràpida i positiva.<br><br>Es presenten conductes i valors incívics (malifetes còmiques, insolidaritat) amb una sanció negativa en el relat d'una manera fàcilment comprensible per a infants de molt poca edat i en un context irreal."
+  },
+  {
+    "titol": "Les Tres Bessones 1x03 - La Ventafocs",
+    "codi": "6444749",
+    "edat": "0",
+    "mesinfo": "Es presenten conductes i valors incívics (malifetes còmiques, insolidaritat) amb una sanció negativa en el relat d'una manera fàcilment comprensible per a infants de molt poca edat."
+  },
+  {
+    "titol": "Les Tres Bessones 1x04 - Sant Jordi",
+    "codi": "6444745",
+    "edat": "0",
+    "raons": "Violència ocasional, irreal, no explícita, d'intensitat molt lleu, no legitimada<br>Por i angoixa ocasional d'afectació lleu",
+    "mesinfo": "<b>Violència</b><br>Un drac dòcil breument esdevé ferotge i intenta atacar els protagonistes llençant-los una flamarada. Es parla de 'matar' el drac, encara que una de les protagonistes recurrentment demana una resolució no violenta, que s'acaba produint.<br><br><b>Por i angoixa</b><br>Vegeu 'Violència'.<br><br>Es presenten conductes i valors incívics (malifetes còmiques, insolidaritat) amb una sanció negativa en el relat d'una manera fàcilment comprensible per a infants de molt poca edat."
+  },
+  {
+    "titol": "Les Tres Bessones 1x05 - Buster Keaton",
+    "codi": "6444741",
+    "edat": "0",
+    "mesinfo": "Es presenten situacions de tensió mínima i conductes perilloses (una persona lligada, taulons que es llencen a les vies del tren i un home n'ha de baixar d'un en marxa per treure-les) en un context irreal de filmació d'una pel·lícula. Una bessona breument parla amb la boca plena."
+  },
+  {
+    "titol": "Les Tres Bessones 1x05 - Buster Keaton",
+    "codi": "6444741",
+    "edat": "0",
+    "raons": "Por i angoixa ocasional d'afectació lleu",
+    "mesinfo": "<b>Por i angoixa</b><br>Es parla d'un conte de terror protagonitzat per una criatura formada per trossos de 'cadàvers'. Les bessones reaccionen disgustades i la criatura la creen a partir d'objectes quotidians. Després, a aquesta criatura li passen un seguit de desgràcies, però tenen una tensió mínima.<br><br>Es presenten conductes i valors incívics (malifetes còmiques, rebuig al diferent) amb una sanció negativa en el relat d'una manera fàcilment comprensible per a infants de molt poca edat."
+  },
+  {
     "titol": "Les Tres Bessones (1995-2003)",
     "codi": "les-tres-bessones-1995-2003",
     "edat": "7",
     "orig": "TP",
-    "potser": "situacions angoixants, drogues lícites o il·lícites i llenguatge groller",
+    "potser": "violència, situacions angoixants, drogues lícites o il·lícites i llenguatge groller",
     "imdb": "tt0283808",
     "serie": true,
     "sx3": true
