@@ -4601,6 +4601,12 @@
     "serie": true
   },
   {
+    "titol": "Gran!",
+    "codi": "gran",
+    "edat": "10",
+    "serie": true
+  },
+  {
     "titol": "El local",
     "codi": "el-local",
     "edat": "10",
