@@ -599,6 +599,12 @@
     "serie": true
   },
   {
+    "titol": "Fullmetal Alchemist Brotherhood",
+    "codi": "fullmetal-alchemist-brotherhood",
+    "edat": "13",
+    "serie": true
+  },
+  {
     "titol": "Cucut",
     "codi": "cucut",
     "edat": "18",
@@ -7866,6 +7872,12 @@
     "titol": "Els barrufets (3D)",
     "codi": "els-barrufets",
     "edat": "7",
+    "serie": true
+  },
+  {
+    "titol": "Les tres bessones.",
+    "codi": "les-tres-bessones",
+    "edat": "0",
     "serie": true
   },
   {
