@@ -7887,6 +7887,18 @@
     "serie": true
   },
   {
+    "titol": "La jove i el mar",
+    "codi": "6377408",
+    "edat": "10",
+    "potser": "drogues lícites o il·lícites"
+  },
+  {
+    "titol": "Col·legues al bosc 2",
+    "codi": "6090743",
+    "edat": "7",
+    "potser": "violència i situacions angoixants"
+  },
+  {
     "_comment": "----------------------------------------------------------------------------------------------------------------------------------",
     "titol": "13 anys... i un dia",
     "codi": "tretze-anys-i-un-dia",
@@ -24302,6 +24314,12 @@
     "codi": "6443169",
     "edat": "10",
     "raons": "Llenguatge groller ocasional d'intensitat alta"
+  },
+  {
+    "titol": "Polònia 31/12/2026",
+    "codi": "6444434",
+    "edat": "13",
+    "raons": "Al·lusions al consum de drogues lícites (alcohol) i il·lícites ('tripis'), presentat de manera neutra<br>Comentaris discriminatoris amb sanció neutra<br>Llenguatge groller freqüent d'intensitat alta"
   },
   {
     "titol": "Pop, la ciutat de paper",
