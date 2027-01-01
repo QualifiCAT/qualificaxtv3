@@ -7899,6 +7899,12 @@
     "potser": "violència i situacions angoixants"
   },
   {
+    "titol": "Superballarina",
+    "codi": "6444245",
+    "edat": "10",
+    "potser": "violència i llenguatge groller"
+  },
+  {
     "_comment": "----------------------------------------------------------------------------------------------------------------------------------",
     "titol": "13 anys... i un dia",
     "codi": "tretze-anys-i-un-dia",
@@ -9093,6 +9099,12 @@
     "codi": "6443119",
     "edat": "13",
     "raons": "Continguts sexuals freqüents d'explicitació mitjana<br>Al·lusions al consum de drogues il·lícites (marihuana), presentat de manera neutra<br>Llenguatge groller freqüent d'intensitat alta"
+  },
+  {
+    "titol": "APM? 31/12/2026",
+    "codi": "6444873",
+    "edat": "10",
+    "raons": "Continguts sexuals ocasionals d'explicitació mitjana<br>Llenguatge groller ocasional d'intensitat alta"
   },
   {
     "titol": "Arrietty i el món dels remenuts (2010)",
