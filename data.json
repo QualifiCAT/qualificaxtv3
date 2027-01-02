@@ -7905,6 +7905,12 @@
     "potser": "violència i llenguatge groller"
   },
   {
+    "titol": "Una bufetada a temps (teatre)",
+    "codi": "6444247",
+    "edat": "13",
+    "potser": "continguts sexuals i llenguatge groller"
+  },
+  {
     "_comment": "----------------------------------------------------------------------------------------------------------------------------------",
     "titol": "13 anys... i un dia",
     "codi": "tretze-anys-i-un-dia",
@@ -22728,6 +22734,12 @@
     "tv3": true
   },
   {
+    "titol": "Nit i dia - &quot;Dia i Nit&quot;: l'altra cara de &quot;Nit i Dia&quot; (making of)",
+    "codi": "5579084",
+    "edat": "13",
+    "raons": "Por i angoixa reiterada d'afectació mitjana"
+  },
+  {
     "titol": "Nit i dia 1x01 - N/N Home",
     "codi": "5581496",
     "edat": "13",
@@ -22870,6 +22882,18 @@
     "codi": "5676048",
     "edat": "18",
     "raons": "Violència ocasional, versemblant, explícita, d'intensitat molt greu, no legitimada"
+  },
+  {
+    "titol": "Nit i dia 2x12 - Memòria",
+    "codi": "5677594",
+    "edat": "13",
+    "raons": "Violència ocasional, versemblant, explícita, d'intensitat molt greu, no legitimada<br>Continguts sexuals freqüents d'explicitació mitjana<br>Por i angoixa reiterada d'afectació mitjana"
+  },
+  {
+    "titol": "Nit i dia 2x13 - Ferides",
+    "codi": "5678813",
+    "edat": "18",
+    "raons": "Violència freqüent, versemblant, explícita, d'intensitat molt greu, no legitimada<br>Por i angoixa reiterada d'afectació alta"
   },
   {
     "titol": "Nits sense ficció",
